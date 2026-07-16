@@ -1,0 +1,43 @@
+[
+    {
+        "node": "Planner",
+        "input": {
+            "shipment_id": "S101",
+            "carrier": "FedEx",
+            "status": "Delayed",
+            "delay_hours": 5,
+            "location": "Dallas"
+        },
+        "output": {
+            "priority": "High",
+            "goal": "Find an alternate carrier",
+            "location": "Dallas"
+        }
+    },
+    {
+        "node": "Decision",
+        "input": {
+            "priority": "High",
+            "goal": "Find an alternate carrier",
+            "location": "Dallas"
+        },
+        "output": {
+            "name": "DHL",
+            "eta": 1,
+            "cost": 120
+        }
+    },
+    {
+        "node": "Executor",
+        "input": {
+            "name": "DHL",
+            "eta": 1,
+            "cost": 120
+        },
+        "output": {
+            "status": "Shipment rerouted",
+            "new_carrier": "DHL",
+            "eta": 1
+        }
+    }
+]

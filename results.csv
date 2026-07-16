@@ -1,0 +1,4 @@
+Model,Workflow Completed,Planning Accuracy,Tool Calling,Error Recovery,Latency (s),Remarks
+Gemini (Prototype),Yes,High,High,High,N/A,LLM integration implemented but API quota limited during testing
+Qwen3 (Planned Comparison),Not Executed,N/A,N/A,N/A,N/A,Evaluation pipeline designed for comparison
+Rule-based Baseline,Yes,High,N/A,N/A,<1,Deterministic decision based on minimum ETA

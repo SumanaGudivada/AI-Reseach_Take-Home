@@ -1,0 +1,7 @@
+{
+    "shipment_id": "S101",
+    "carrier": "FedEx",
+    "status": "Delayed",
+    "delay_hours": 5,
+    "location": "Dallas"
+}
